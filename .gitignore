@@ -1,0 +1,15 @@
+# Personal and sensitive data
+data/
+*.zip
+export.xml
+export_cda.xml
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
