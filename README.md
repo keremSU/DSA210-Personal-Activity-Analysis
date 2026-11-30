@@ -1,15 +1,33 @@
-# DSA210 - Personal Activity Analysis
+# DSA210 – Personal Activity Analysis
 
-This project investigates the relationship between daily step counts recorded by Apple Health and historical weather conditions from Open-Meteo.
+## Project Overview
 
-## Research Questions
-- Is daily step count associated with temperature?
-- Do rainy days correspond to lower step counts?
-- How does walking activity differ between weekdays and weekends?
+This project investigates patterns in daily physical activity using personal data and statistical analysis.
 
-## Data Sources
-- Apple Health: Personal daily step counts
-- Open-Meteo: Historical weather data (subject to course approval)
+The primary objective is to explore how daily behaviors relate to physical activity and whether these relationships can help predict daily step counts.
+
+## Planned Data Sources
+
+- **Apple Health:** Daily step counts
+- **Apple Photos:** Daily photo counts
+- **Spotify:** Daily listening duration
+- **Weather Data:** Historical environmental conditions (subject to course policy approval)
+
+The preliminary Apple Health analysis covers approximately 569 days, from April 2025 to November 2026.
+
+## Planned Analysis
+
+- Data cleaning and integration
+- Exploratory data analysis and visualization
+- Correlation and statistical analysis
+- Predictive modeling and performance evaluation
+
+## Privacy
+
+Raw personal data will not be publicly shared. The project will use derived and aggregated features while considering privacy and reproducibility.
 
 ## Project Status
-Initial setup. Data analysis has not started.
+
+**In Progress — Initial Data Collection**
+
+DSA210 | Sabancı University
