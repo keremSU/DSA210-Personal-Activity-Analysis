@@ -1,15 +1,18 @@
 # Personal and sensitive data
 data/
 *.zip
-export.xml
-export_cda.xml
+*.xml
 
 # Python
 __pycache__/
 .venv/
 .ipynb_checkpoints/
+*.pyc
 
 # Credentials
 .env
 .env.*
 !.env.example
+
+# macOS
+.DS_Store
